@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luddu Royale</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎲 Luddu Royale</h1>
+      <p>Play online with friends or challenge AI in real time.</p>
+    </header>
+
+    <main>
+      <section class="panel" id="home-page">
+        <h2>Home / Play</h2>
+        <div class="grid">
+          <input id="playerName" placeholder="Your name" value="Player" />
+          <input id="avatar" placeholder="Avatar emoji" value="😎" />
+        </div>
+        <div class="actions">
+          <button id="createRoom">Create Room</button>
+          <button id="quickMatch">Quick Match</button>
+        </div>
+
+        <div class="join-row">
+          <input id="roomCode" placeholder="Room code" />
+          <button id="joinRoom">Join Room</button>
+        </div>
+
+        <div class="join-row">
+          <button id="startAiBasic">AI Basic</button>
+          <button id="startAiMedium">AI Medium</button>
+        </div>
+
+        <p id="status">Waiting to connect…</p>
+      </section>
+
+      <section class="panel" id="game-room-page">
+        <h2>Game Room</h2>
+        <p id="roomInfo">Room: -</p>
+        <p id="turnInfo">Turn: -</p>
+        <button id="startGame">Start Game</button>
+        <button id="rollDice">Roll Dice</button>
+        <div id="dice" class="dice">🎲</div>
+        <div id="validMoves"></div>
+      </section>
+
+      <section class="board panel" id="play-page">
+        <h2>Board</h2>
+        <div id="board"></div>
+      </section>
+
+      <section class="panel" id="leaderboard-page">
+        <h2>Leaderboard</h2>
+        <ul id="leaderboard"></ul>
+      </section>
+
+      <section class="panel" id="profile-page">
+        <h2>Profile</h2>
+        <pre id="profile"></pre>
+      </section>
+
+      <section class="panel" id="chat-panel">
+        <h2>Chat</h2>
+        <div id="chatMessages"></div>
+        <div class="join-row">
+          <input id="chatInput" placeholder="Send a message" />
+          <button id="sendChat">Send</button>
+        </div>
+      </section>
+    </main>
+
+    <audio id="diceSound" src="https://actions.google.com/sounds/v1/cartoon/wood_plank_flicks.ogg" preload="auto"></audio>
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
